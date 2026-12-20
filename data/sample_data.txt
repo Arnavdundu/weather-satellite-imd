@@ -1,0 +1,5 @@
+#stationId,city,date,tempMinC,tempMaxC,humidityPct,pressureHpa,windKmph,rainfallMm,co2Ppm,uvIndex
+IMD-PNQ,Pune,2026-12-18,14.5,31.2,54.0,1013.2,11.5,0.0,418.0,6.2
+IMD-MUM,Mumbai,2026-12-18,22.0,32.8,76.0,1010.5,19.0,12.4,612.0,7.1
+IMD-DEL,New Delhi,2026-12-18,8.4,23.6,64.0,1018.1,9.2,0.0,945.0,4.0
+IMD-NAG,Nagpur,2026-12-18,18.2,41.0,28.0,1006.8,14.0,0.0,480.0,9.5

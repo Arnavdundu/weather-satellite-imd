@@ -1,0 +1,10 @@
+build/
+*.o
+*.out
+*.exe
+*.log
+core
+data/imd_report.txt
+googletest/
+.venv/
+.vscode/
